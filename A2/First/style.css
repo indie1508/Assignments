@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    color: rgb(80, 14, 14);
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.top{
+    height: 35%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+}
+.center{
+    height: 35%;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+}
+.bottom{
+    height:30%;
+    width: 100%;
+    background-color:white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.text{
+    height: 100%;
+    width: 25%;
+    background-color:white;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 7px;
+    color: red;
+}
+.images{
+  height: 100%;
+  width: 75%;
+  background-color: white;
+  display: flex;
+  gap: 10px;
+
+}
+.image1{
+    background-color: rgb(25, 137, 91);
+    height: 100%;
+    width: 30%;
+    border-radius: 30px;
+}
+ .image2{
+    background-color: rgb(158, 16, 201);
+    height: 100%;
+    width: 33%;
+    border-radius: 30px;
+}
+.image3{
+    background-color: darkgoldenrod;
+    height: 100%;
+    width: 34%;
+    border-radius: 30px;
+} 
+.top-image{
+    display: flex;
+    align-items: start;
+    height: 100%;
+    width: 20%;
+}
+
+.top-images1{
+    height: 100px;
+    width: 100px;
+}
+
+.top-center{
+    height: 100%;
+    width: 54%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.first-line{
+    position: absolute;
+    top: 50px;
+    left: 270px;
+} 
+
+.second-line{
+    position: absolute;
+    top: 140px;
+    left: 392px;
+}
+p{
+    position: absolute;
+    bottom: 10px;
+    top: 250px;
+    left: 398px;
+}
+
+.image5{
+    height: 30px;
+}
+
+.top-right{
+    position: absolute;
+    right: 50px;
+    top: 50px;
+} 
+
+.bottom-top{
+    font-size: 20px;
+    margin-top: 60px;
+}
+.bottom-center{
+    font-size:25px;
+    margin-bottom:55px;
+}
+
+span{
+    color: rgba(115, 118, 118, 0.887);
+}

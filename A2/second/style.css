@@ -1,0 +1,233 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background:linear-gradient(to right, rgba(7, 1, 23, 0.627),rgb(9, 56, 99));
+}
+
+header{
+    height: 13%;
+    width: 100%;
+    /* background-color: chartreuse; */
+    display: flex;
+}
+
+.section1{
+    height:35%;
+    width: 100%;
+    /* background-color: blueviolet; */
+    display: flex;
+    padding: 15px;
+    gap: 15px;
+    align-items: center;
+    justify-content: center; 
+}
+.section2{
+    height:35%;
+    width: 100%;
+    /* background-color: rgb(20, 191, 243); */
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+}
+footer{
+    height: 17%;
+    width: 100%;
+    /* background-color: aqua; */
+}
+
+.image1{
+    height: 100%;
+    width: 30%;
+    /* background-color: aquamarine; */
+    border-radius: 10px;
+}
+.image2{
+    height: 100%;
+    width: 17.5%;
+    background-color: rgb(40, 199, 38);
+    border-radius: 15px;
+}
+.image3{
+    height: 100%;
+    width: 17.5%;
+    background-color: rgb(203, 206, 13);
+    border-radius: 15px;
+}
+.image4{
+    height: 100%;
+    width: 20%;
+    background-color: rgb(14, 128, 173);
+    width: 17.5%;
+    border-radius: 15px;
+}
+
+.image5{
+    height: 100%;
+    width: 20%;
+    background-color: rgb(40, 199, 38);
+    width: 17.5%;
+    border-radius: 15px;
+}
+.image6{
+    height: 100%;
+    width: 20%;
+    background-color: rgb(203, 206, 13);
+    border-radius: 15px;
+}
+.image7{
+    height: 100%;
+    width: 20%;
+    background-color: rgb(14, 128, 173);
+    border-radius: 15px;
+}
+
+.image8{
+    height: 100%;
+    width: 20%;
+    background-color: rgb(203, 206, 13);
+    border-radius: 15px;
+}
+.image9{
+    height: 100%;
+    width: 20%;
+    background-color: rgb(14, 128, 173);
+    border-radius: 15px;
+}
+.top-left{
+    display: flex;
+    height: 100%;
+    width: 25%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.top-center{
+    height: 100%;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+}
+.top-center1{
+    padding: 20px;
+    
+}
+.top-center2{
+     padding: 20px;
+}
+
+.line{
+    width: 2px;
+    height: 100px;
+    background-color: rgb(3, 20, 10);
+}
+
+.top-right{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 10%;
+}
+button{
+    width: 80%;
+    height: 30%;
+    border-radius: 15%;
+    background-color: rgb(10, 70, 93);
+}
+
+.bottom1{
+    height: 50%;
+    width: 100%;
+    /* background-color: rgb(85, 14, 66); */
+    display: flex;
+    padding: 5px;
+    gap: 5px;
+}
+.left-bottom1{
+    height: 100%;
+    width: 20%;
+    /* background-color: blanchedalmond; */
+    border-radius: 5px;
+    padding: 11px;
+}
+
+.center1{
+    height: 100%;
+    width: 25%;
+    /* background-color: rgb(186, 124, 29); */
+    border-radius: 5px;
+    padding: 11px;
+}
+.center2{
+    height: 100%;
+    width: 25%;
+    /* background-color: rgb(30, 205, 118); */
+    border-radius: 5px;
+    padding: 11px;
+}
+.right-bottom1{
+    height: 100%;
+    width: 25%;
+    /* background-color: rgb(132, 24, 140); */
+    border-radius: 5px;
+    padding: 11px;
+}
+.bottom2{
+    height: 50%;
+    width: 100%;
+    /* background-color: rgb(219, 60, 60); */
+   display: flex;
+   justify-content: space-around;
+}
+.left-bottom2{
+    height: 100%;
+    width: 33%;
+    /* background-color: blueviolet; */
+}
+.center3{
+    height: 100%;
+    width: 33%;
+    /* background-color: rgb(138, 71, 22); */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    color: aliceblue;
+}
+.right-bottom2{
+    height: 100%;
+    width: 33%;
+    /* background-color: rgba(23, 162, 164, 0.525); */
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 25px;
+
+}
+.left-bottom2{
+    display: flex;
+    align-items: center;
+    padding: 30px;
+}
+.image10{
+    height: 50px;
+}
