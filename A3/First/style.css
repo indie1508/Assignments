@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background:linear-gradient(to right,rgb(46, 3, 32),rgb(99, 3, 70));
+}
+
+nav{
+    height: 10%;
+    width: 100%;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5px;
+}
+.top-left{
+    width: 30%;
+    height: 100%;
+    /* background-color: chocolate; */
+    display: flex;
+    padding: 5px;
+}
+.top-center{
+    width: 40%;
+    height: 100%;
+    /* background-color: rgb(72, 13, 161);   */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.top-right{
+    width: 30%;
+    height: 100%;
+    /* background-color: chocolate; */
+    display: flex;
+   align-items: center;
+   justify-content: end;
+   padding-right: 30px;
+}
+h3:hover{
+    border-bottom: 2px solid rgb(206, 25, 73);
+}
+.logo{
+    height: 100px;
+    width: 400px;
+}
+.fa-bars-staggered{
+    height: 50px;
+    width: 30px;
+}
+.center-left{
+    display: flex;
+    width: 100%;
+}
+.info{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+.buttons{
+    height: 150px;
+    width: 100%;
+    /* background-color: darksalmon; */
+    margin-left: 30px;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+}
+
+button{
+    height: 80px;
+    width: 40%;
+    background-color:rgb(99, 3, 70);
+    border-radius: 30px;
+}
+button:hover{
+    background-color: orangered;
+}
+h1{
+    font-size: 150px;
+    margin-left: 40px;
+    opacity: 0.356;
+    z-index: 1;
+    position: absolute;
+    bottom: 290px;
+}
+.image1{
+    height: 300px;
+}
+.screen{
+    display: flex;
+    height: 70%;
+    width: 70%;
+}
+.center-right{
+    display: flex;
+    width: 50%;
+    align-items: center;
+    margin-left: 150px;
+    /* background-color: aquamarine; */
+}
+.feature{
+    display: flex;
+    flex-direction: column;
+    width: 10%;
+    /* background-color: rgb(177, 13, 13); */
+    margin-left: 15px;
+    padding: 5px;
+    align-items: center;
+}
+.line{
+    display: flex;
+    height: 30%;
+    width: 2px;
+    background-color: rgb(142, 6, 126);
+    /* margin-left: 1px; */
+}
+.image2{
+    display: flex;
+    margin-left: 80px;
+}
+footer{
+    height: 40%;
+    width: 100%;
+    display: flex;
+    /* background-color: rgb(83, 7, 69); */
+    position: absolute;
+    gap: 15px;
+    border-radius: 50px;
+    padding: 10px;
+}
+.image3{
+    height: 30px;
+}
