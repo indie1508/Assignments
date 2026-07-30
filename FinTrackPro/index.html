@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://kit.fontawesome.com/50fb512f91.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+</head>
+
+<body>
+
+    <main>
+
+        <!-- Top Left -->
+        <div class="left-top">
+            <div class="logo">
+                <i class="fa-brands fa-buffer"></i>
+                <h3>
+                    FitTrack Pro <br>
+                    Enterprise Finance
+                </h3>
+            </div>
+        </div>
+
+        <!-- Top Right -->
+        <div class="left-right"></div>
+
+        <!-- Sidebar -->
+        <div class="left-bottom">
+
+            <div class="section">
+
+                <button id="dashboard">
+                    <i class="fa-solid fa-gear"></i>
+                    <h3>Dashboard</h3>
+                </button>
+
+                <button id="setting">
+                    <img src="menu.png" alt="Menu">
+                    <h3>Settings</h3>
+                </button>
+
+            </div>
+
+            <div class="transaction">
+                <button id="add">
+                    <h3>+ Add Transaction</h3>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Dashboard -->
+        <div class="right-bottom">
+
+            <div class="dashboard">
+
+                <!-- Header -->
+                <div class="intro">
+                    <h1>Financial Overview</h1>
+                    <h3>Real-time tracking application</h3>
+                </div>
+
+                <!-- Status Cards -->
+                <div class="status">
+
+                    <div class="card">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <h2>Current Balance</h2>
+                        <h4>$0.00</h4>
+                    </div>
+
+                    <div class="card">
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                        <h2>Total Income</h2>
+                        <h4>$0.00</h4>
+                    </div>
+
+                    <div class="card">
+                        <i class="fa-solid fa-arrow-trend-down"></i>
+                        <h2>Total Expense</h2>
+                        <h4>$0.00</h4>
+                    </div>
+
+                    <div class="card">
+                        <i class="fa-solid fa-piggy-bank"></i>
+                        <h2>Total Transaction</h2>
+                        <h4>0</h4>
+                    </div>
+
+                </div>
+
+                <!-- Analysis -->
+                <div class="analysis">
+
+                    <!-- Graph -->
+                    <div class="graph">
+                        <canvas id="myChart"></canvas>
+                    </div>
+
+                    <!-- Preferences -->
+                    <div class="mode">
+
+                        <h1>Preferences</h1>
+
+                        <div class="dark">
+                            <h3>Dark Mode</h3>
+
+                            <div class="toggle">
+                                <div class="circle"></div>
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <button id="reset">
+                            <i class="fa-solid fa-trash"></i>
+                            <h4>Reset All Data</h4>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Transaction History -->
+                <div class="history">
+
+                 <h2>All Transactions</h2>
+
+                <div class="history-controls">
+
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search transactions...">
+        </div>
+
+        <select>
+            <option>All Types</option>
+            <option>Income</option>
+            <option>Expense</option>
+        </select>
+
+    </div>
+
+    <!-- Table Header -->
+    <div class="history-header">
+        <h3>Date</h3>
+        <h3>Description</h3>
+        <h3>Category</h3>
+        <h3>Amount</h3>
+        <h3>Actions</h3>
+    </div>
+
+    <!-- Transaction List -->
+    <div id="transactionList">
+
+        <div class="transaction">
+
+            <p>2026-07-13</p>
+
+            <p class="desc">Amazon</p>
+
+            <span class="badge">Recharge & Bills</span>
+
+            <p class="expense">-$123.00</p>
+
+            <div class="actions">
+                <i class="fa-solid fa-pen"></i>
+                <i class="fa-solid fa-trash"></i>
+            </div>
+
+        </div>
+
+        <div class="transaction">
+
+            <p>2026-07-14</p>
+
+            <p class="desc">Salary</p>
+
+            <span class="badge salary">Salary</span>
+
+            <p class="income">$2500.00</p>
+
+            <div class="actions">
+                <i class="fa-solid fa-pen"></i>
+                <i class="fa-solid fa-trash"></i>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+            </div>
+         
+           <div class="setting">
+
+    <div class="setintro">
+        <h2>Settings</h2>
+        <p>Manage your account profile and app formatting.</p>
+    </div>
+
+    <div class="profiledetails">
+
+        <h2>Profile Details</h2>
+
+        <div class="customer">
+
+            <div class="name">
+                <h3>Full Name</h3>
+                <input
+                    type="text"
+                    id="entername"
+                    placeholder="Enter the name"
+                >
+            </div>
+
+            <div class="currency">
+                <h3>Primary Currency</h3>
+                <input
+                    type="text"
+                    id="entercurrency"
+                    placeholder="Currency"
+                >
+            </div>
+
+        </div>
+          <div class="save">
+            <button class="change">Save Changes</button>
+          </div>
+    </div>
+
+     </div>
+             
+        </div>
+
+    </main>
+     <section>
+        <div class="addtransaction">
+            <h3>Add Transaction</h3>
+            <h3 id="cancel">X</h3>
+        </div>
+        <div class="type">
+            <h3>Type</h3>
+            <select name="Expense" id="income">
+                 <option value="Harsh">Income</option>
+                 <option value="Harsh">Expense</option>
+            </select>
+        </div>
+        <div class="description">
+            <h3>Description</h3>
+            <input id="expense" type="text" placeholder="e.g Amazon,Salary,Coofee">
+        </div>
+        <div class="form">
+            <div class="amount">
+                <h3>Amount</h3>
+                <input type="text" id="amnt">
+            </div>
+            <div class="date">
+                <h3>Date</h3>
+                <input type="date" id="date">
+            </div>
+        </div>
+        <div class="category">
+             <h3>Category</h3>
+            <select name="Expense" id="ctg">
+                 <option value="Harsh">Food & Dining</option>
+                 <option value="Harsh">Shopping</option>
+                 <option value="Harsh">Recharge & Bills</option>
+                 <option value="Harsh">Petrol Auto</option>
+                 <option value="Harsh">Utilities</option>
+                 <option value="Harsh">Salary</option>
+                 <option value="Harsh">Entertainment</option>
+                 <option value="Harsh">Other</option>
+            </select>
+         </div> 
+        <div class="saveTransaction">
+            <button id="save">Save Transaction</button>
+        </div>
+     </section>
+    <script src="script.js"></script>
+
+</body>
+</html>
